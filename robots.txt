@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nbajasper.github.io/nba-jasper-tech-studio/sitemap.xml
